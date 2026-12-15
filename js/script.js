@@ -11,6 +11,8 @@ const BUSINESS_ADDRESS = "Jalan Siliwangi Kasturi No.5, Cirendang, Kuningan, Kab
 
 // Ganti ilustrasi kategori ini dengan foto asli lewat properti image.
 const MENU_ITEMS = [
+  { nama: "Paket Hemat Nasi Campur Ayam Goreng", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ayam goreng", price: 12000, image: "images/menu-paket.svg" },
+  { nama: "Paket Hemat Nasi Campur Rendang", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan rendang", price: 12000, image: "images/menu-paket.svg" },
   { nama: "Nasi Campur Rendang", kategori: "Paket Nasi Campur", deskripsi: "Nasi hangat dengan rendang berbumbu kaya rempah.", price: 19000, image: "images/menu-paket.svg" },
   { nama: "Nasi Campur Ayam Bakar", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ayam bakar berbumbu hingga harum.", price: 19000, image: "images/menu-paket.svg" },
   { nama: "Nasi Campur Ikan Kembung", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ikan kembung gurih.", price: 17000, image: "images/menu-paket.svg" },
