@@ -44,6 +44,16 @@ button { font: inherit; }
 .eyebrow { margin: 0 0 .75rem; color: var(--maroon-soft); font-size: .74rem; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
 .hero-eyebrow { display: flex; align-items: center; gap: .55rem; color: var(--gold-light); }
 .hero-eyebrow span { width: 1.5rem; height: 1px; background: var(--gold); }
+.hero-eyebrow, .hero h1, .hero-copy, .hero-hours, .hero-actions { animation: hero-enter .65s both; }
+.hero-eyebrow { animation-delay: .08s; }
+.hero h1 { animation-delay: .18s; }
+.hero-copy { animation-delay: .28s; }
+.hero-hours { animation-delay: .36s; }
+.hero-actions { animation-delay: .44s; }
+@keyframes hero-enter {
+  from { opacity: 0; translate: 0 16px; }
+  to { opacity: 1; translate: 0 0; }
+}
 .hero h1 { margin: 0; max-width: 13ch; font: 700 clamp(3.2rem, 11vw, 6rem)/.98 var(--heading-font); letter-spacing: -.04em; }
 .hero h1 span { color: var(--gold-light); }
 .hero-copy { max-width: 28rem; margin: 1.5rem 0 1rem; color: rgba(255, 253, 248, .83); font-size: 1.05rem; }
@@ -59,7 +69,10 @@ button { font: inherit; }
 .button-gold:hover { background: #f7e3ae; }
 .button-outline { border-color: rgba(255, 253, 248, .55); color: var(--paper); }
 .button-outline:hover { color: var(--maroon); background: var(--paper); }
-.hero-stamp { position: absolute; right: 6%; top: 34%; width: 10.5rem; height: 10.5rem; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid rgba(240, 212, 141, .65); border-radius: 50%; color: var(--gold-light); transform: rotate(12deg); }
+.hero-stamp { position: absolute; right: 6%; top: 34%; width: 10.5rem; height: 10.5rem; display: flex; flex-direction: column; justify-content: center; align-items: center; border: 1px solid rgba(240, 212, 141, .65); border-radius: 50%; color: var(--gold-light); transform: rotate(12deg); animation: stamp-float 6s ease-in-out infinite; }
+@keyframes stamp-float {
+  50% { transform: rotate(12deg) translateY(-7px); }
+}
 .hero-stamp::before { position: absolute; inset: .55rem; content: ""; border: 1px dashed rgba(240, 212, 141, .55); border-radius: 50%; }
 .hero-stamp span { font-size: .57rem; letter-spacing: .22em; }
 .hero-stamp strong { font: 700 1.55rem var(--heading-font); letter-spacing: .07em; }
@@ -92,9 +105,14 @@ button { font: inherit; }
 .filter-button { min-height: 2.65rem; padding: .55rem 1rem; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); background: var(--paper); cursor: pointer; font-size: .8rem; transition: .2s ease; }
 .filter-button:hover, .filter-button[aria-pressed="true"] { border-color: var(--maroon); color: var(--paper); background: var(--maroon); }
 .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.1rem; }
-.menu-card { overflow: hidden; border: 1px solid rgba(100, 29, 36, .08); border-radius: 6px; background: var(--paper); box-shadow: 0 5px 18px rgba(48, 39, 35, .04); transition: transform .25s, box-shadow .25s; }
+.menu-card { overflow: hidden; border: 1px solid rgba(100, 29, 36, .08); border-radius: 6px; background: var(--paper); box-shadow: 0 5px 18px rgba(48, 39, 35, .04); transition: transform .25s, box-shadow .25s; animation: card-enter .45s both; animation-delay: calc(var(--card-index, 0) * 45ms); }
 .menu-card:hover { transform: translateY(-5px); box-shadow: 0 14px 28px rgba(48, 39, 35, .12); }
-.menu-card img { width: 100%; height: 11rem; display: block; object-fit: cover; background: #773238; }
+.menu-card img { width: 100%; height: 11rem; display: block; object-fit: cover; background: #773238; transition: transform .45s ease; }
+.menu-card:hover img { transform: scale(1.05); }
+@keyframes card-enter {
+  from { opacity: 0; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
 .menu-card-body { padding: 1rem 1.1rem 1.15rem; }
 .menu-category { margin: 0 0 .3rem; color: var(--maroon-soft); font-size: .67rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .menu-card h3 { margin: 0; color: var(--maroon-deep); font: 700 1.08rem/1.35 var(--heading-font); }
@@ -174,6 +192,6 @@ button { font: inherit; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }

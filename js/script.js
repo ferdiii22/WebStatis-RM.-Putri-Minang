@@ -39,12 +39,12 @@ function renderMenu(category = "Semua") {
     ? MENU_ITEMS
     : MENU_ITEMS.filter((item) => item.category === category);
 
-  menuGrid.innerHTML = items.map((item) => {
+  menuGrid.innerHTML = items.map((item, index) => {
     const price = CONFIG.showPrice && item.price
       ? `<p class="menu-price">${escapeHtml(item.price)}</p>`
       : "";
     return `
-      <article class="menu-card">
+      <article class="menu-card" style="--card-index: ${index}">
         <img src="${escapeHtml(item.image)}" alt="Ilustrasi ${escapeHtml(item.name)}" loading="lazy">
         <div class="menu-card-body">
           <p class="menu-category">${escapeHtml(item.category)}</p>
