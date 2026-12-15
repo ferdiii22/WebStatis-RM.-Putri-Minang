@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nikmati masakan Padang dan Minang bercita rasa autentik di RM. Putri Minang, Cirendang, Kuningan. Buka setiap hari pukul 10.00–22.00 WIB.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RM. Putri Minang | Masakan Padang di Cirendang">
+  <meta property="og:description" content="Hidangan Minang penuh cita rasa, disajikan hangat di Cirendang, Kuningan.">
+  <meta property="og:locale" content="id_ID">
+  <meta name="theme-color" content="#641d24">
+  <title>RM. Putri Minang | Masakan Padang di Cirendang, Kuningan</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "RM. Putri Minang",
+    "servesCuisine": ["Masakan Padang", "Masakan Minang"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jalan Siliwangi Kasturi No.5",
+      "addressLocality": "Cirendang, Kuningan",
+      "addressRegion": "Jawa Barat",
+      "postalCode": "45517",
+      "addressCountry": "ID"
+    },
+    "openingHours": "Mo-Su 10:00-22:00"
+  }
+  </script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda" aria-label="RM. Putri Minang, ke beranda">
+        <span class="brand-mark" aria-hidden="true">PM</span>
+        <span>RM. Putri Minang</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#keunggulan">Keunggulan</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> Cita Rasa Ranah Minang</p>
+        <h1>RM. Putri<br><span>Minang</span></h1>
+        <p class="hero-copy">Hidangan Minang kaya rempah, diracik dengan rasa rumahan dan disajikan sepenuh hati.</p>
+        <p class="hero-hours"><span aria-hidden="true">◷</span> Buka setiap hari, 10.00–22.00 WIB</p>
+        <div class="hero-actions">
+          <a class="button button-outline" href="#menu">Lihat Menu <span aria-hidden="true">↓</span></a>
+          <div class="order-actions" id="hero-order-actions"></div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true"><span>RASA</span><strong>ASLI</strong><span>MINANG</span></div>
+      </div>
+      <div class="hero-bottom container"><span>Jl. Siliwangi, Cirendang, Kuningan (depan Mega Baja / Gudang Aki)</span><span class="hero-line"></span></div>
+    </section>
+
+    <section class="about section-space" id="tentang">
+      <div class="container about-grid">
+        <div class="about-art reveal" aria-hidden="true">
+          <div class="about-art-inner">
+            <span class="art-sun"></span>
+            <span class="art-roof">⌂</span>
+            <p>Rasa Minang<br><strong>di Cirendang</strong></p>
+            <span class="art-decoration">✳</span>
+          </div>
+          <span class="art-caption">Dari dapur kami, untuk meja Anda</span>
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">Tentang Kami</p>
+          <h2>Selera Minang,<br><em>dekat di hati.</em></h2>
+          <p>RM. Putri Minang hadir melayani masakan Minang di Cirendang, Kuningan, dengan hidangan kaya rempah dan pilihan lauk serta pelengkap yang akrab di meja makan keluarga.</p>
+          <p>Mampir untuk santap siang, makan malam, atau membawa pulang masakan favorit. Selalu ada hidangan hangat yang menanti Anda.</p>
+          <a class="text-link" href="#lokasi">Temukan lokasi kami <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-space" id="menu">
+      <div class="container">
+        <div class="section-heading menu-heading reveal">
+          <p class="eyebrow">Dari Dapur Kami</p>
+          <h2>Menu <em>Favorit</em></h2>
+          <p>Pilih sajian yang menggugah selera, diracik dengan sentuhan bumbu Minang.</p>
+        </div>
+        <div class="menu-filters reveal" role="group" aria-label="Filter kategori menu" id="menu-filters"></div>
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="features section-space" id="keunggulan">
+      <div class="container">
+        <div class="section-heading section-heading-light features-heading reveal">
+          <p class="eyebrow">Kenapa Putri Minang?</p>
+          <h2>Lezatnya terasa<br><em>istimewa.</em></h2>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">✳</span>
+            <h3>Bumbu Autentik</h3>
+            <p>Rempah dan racikan khas Minang untuk rasa yang kaya dan berkesan.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">❋</span>
+            <h3>Bahan Segar</h3>
+            <p>Bahan pilihan diolah untuk menemani setiap sajian dengan nikmat.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">♡</span>
+            <h3>Porsi Bersahabat</h3>
+            <p>Sajian mengenyangkan dengan pilihan lauk untuk beragam selera.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="feature-icon" aria-hidden="true">◷</span>
+            <h3>Buka Sampai Malam</h3>
+            <p>Siap menyambut Anda setiap hari dari pukul 10.00 hingga 22.00 WIB.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="location section-space" id="lokasi">
+      <div class="container">
+        <div class="section-heading location-heading reveal">
+          <p class="eyebrow">Mampir dan Bersantap</p>
+          <h2>Kunjungi <em>Kami</em></h2>
+          <p>Kami menanti Anda di Cirendang, Kuningan.</p>
+        </div>
+        <div class="location-grid">
+          <div class="location-details reveal">
+            <div class="detail-item">
+              <span class="detail-icon" aria-hidden="true">⌖</span>
+              <div><h3>Alamat</h3><address>Jalan Siliwangi Kasturi No.5, Cirendang, Kuningan, Kabupaten Kuningan, Jawa Barat 45517</address></div>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon" aria-hidden="true">◷</span>
+              <div><h3>Jam Operasional</h3><p>Setiap hari<br>10.00–22.00 WIB</p></div>
+            </div>
+            <div class="detail-item phone-display" id="phone-display" hidden>
+              <span class="detail-icon" aria-hidden="true">☎</span>
+              <div><h3>Telepon & WhatsApp</h3><p id="phone-number"></p></div>
+            </div>
+            <div class="order-actions location-order-actions" id="location-order-actions"></div>
+            <a class="button button-map maps-link" href="#lokasi" target="_blank" rel="noopener noreferrer">Buka di Google Maps <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="map-frame reveal">
+            <iframe title="Peta lokasi RM. Putri Minang di Cirendang, Kuningan" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#beranda"><span class="brand-mark" aria-hidden="true">PM</span><span>RM. Putri Minang</span></a>
+      <p>Hidangan Minang, hangat untuk semua.</p>
+      <div class="social-links" id="social-links" aria-label="Media sosial"></div>
+      <p class="copyright">© <span id="current-year"></span> RM. Putri Minang. Semua hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <div class="floating-order-container" id="floating-order-actions" aria-label="Pesan online"></div>
+</body>
+</html>

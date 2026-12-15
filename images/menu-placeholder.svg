@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi hidangan Minang</title>
+  <desc id="description">Ilustrasi piring saji dengan warna marun dan emas sebagai gambar sementara menu.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7c3034"/>
+      <stop offset="1" stop-color="#401619"/>
+    </linearGradient>
+    <radialGradient id="plate">
+      <stop offset="0" stop-color="#fff8e9"/>
+      <stop offset=".78" stop-color="#f0dfc0"/>
+      <stop offset="1" stop-color="#d5aa62"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#background)"/>
+  <circle cx="400" cy="265" r="205" fill="#211012" opacity=".22"/>
+  <circle cx="390" cy="245" r="190" fill="url(#plate)"/>
+  <circle cx="390" cy="245" r="151" fill="#fffdf8"/>
+  <path d="M288 257c24-68 68-96 129-77 38 12 67 43 75 84-37 40-91 62-145 52-28-5-48-25-59-59Z" fill="#8c3830"/>
+  <path d="M320 209c26-20 62-29 92-20 24 7 47 25 58 47-29 7-65 12-99 4-23-5-39-15-51-31Z" fill="#c47a32"/>
+  <path d="M329 277c40-10 91-1 127 17-28 28-68 42-106 29-19-7-31-23-21-46Z" fill="#547442"/>
+  <circle cx="349" cy="230" r="9" fill="#e1bb62"/>
+  <circle cx="427" cy="224" r="7" fill="#e1bb62"/>
+  <circle cx="395" cy="293" r="7" fill="#e1bb62"/>
+  <path d="M122 91h88M591 403h90" stroke="#e4bd6d" stroke-width="3" opacity=".7"/>
+  <circle cx="163" cy="91" r="5" fill="#e4bd6d"/>
+  <circle cx="634" cy="403" r="5" fill="#e4bd6d"/>
+</svg>

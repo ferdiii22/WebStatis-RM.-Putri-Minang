@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi sayur dan pelengkap</title>
+  <desc id="description">Tiga mangkuk kecil berisi sayur dan sambal sebagai ilustrasi menu sementara.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#d8dfbe"/>
+      <stop offset="1" stop-color="#8d9a69"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#ecd8b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="400" cy="260" r="214" fill="#52613d" opacity=".14"/>
+  <path d="M130 310c17 85 77 126 152 126s135-41 152-126Z" fill="url(#bowl)"/>
+  <path d="M350 310c17 85 77 126 152 126s135-41 152-126Z" fill="url(#bowl)"/>
+  <path d="M242 191c16 67 66 103 123 103s107-36 123-103Z" fill="#f7ecd5"/>
+  <ellipse cx="282" cy="307" rx="152" ry="28" fill="#fffdf8"/>
+  <ellipse cx="502" cy="307" rx="152" ry="28" fill="#fffdf8"/>
+  <ellipse cx="365" cy="190" rx="123" ry="26" fill="#fffdf8"/>
+  <ellipse cx="282" cy="307" rx="124" ry="17" fill="#678047"/>
+  <ellipse cx="502" cy="307" rx="124" ry="17" fill="#bd4931"/>
+  <ellipse cx="365" cy="190" rx="96" ry="16" fill="#d9a53e"/>
+  <path d="M252 295c22-19 48-26 72-20M467 298c17-17 40-23 66-20" fill="none" stroke="#8ab05b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M324 178c18-12 39-17 61-15" fill="none" stroke="#f2d18a" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="280" cy="302" r="5" fill="#f2d18a"/>
+  <circle cx="515" cy="302" r="5" fill="#f2d18a"/>
+</svg>

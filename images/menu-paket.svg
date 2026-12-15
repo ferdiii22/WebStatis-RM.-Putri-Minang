@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi paket nasi Minang</title>
+  <desc id="description">Piring nasi dengan lauk rendang, sayuran, dan sambal sebagai ilustrasi menu sementara.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e6a14a"/>
+      <stop offset="1" stop-color="#a34230"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#f0ddbd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="400" cy="270" r="215" fill="#57261f" opacity=".2"/>
+  <ellipse cx="390" cy="250" rx="206" ry="176" fill="url(#plate)"/>
+  <ellipse cx="390" cy="250" rx="165" ry="137" fill="#fffdf8"/>
+  <path d="M250 237c19-48 61-73 115-65 46 6 76 41 82 87-33 35-77 54-122 48-42-5-71-30-75-70Z" fill="#fff8e6"/>
+  <path d="M450 180c48-23 95 5 103 47 6 35-28 65-68 59-38-6-61-32-53-66 3-14 8-27 18-40Z" fill="#793222"/>
+  <path d="M455 194c28-9 58 1 71 22-25 16-53 21-79 9 0-12 2-22 8-31Z" fill="#c56436"/>
+  <path d="M306 310c31-28 84-28 115 0-17 26-44 37-73 31-20-4-34-14-42-31Z" fill="#678047"/>
+  <circle cx="522" cy="292" r="17" fill="#bd412f"/>
+  <circle cx="522" cy="292" r="8" fill="#f2d18a"/>
+  <path d="M130 105h78M592 408h78" stroke="#fff1d2" stroke-width="3" opacity=".7"/>
+  <circle cx="169" cy="105" r="5" fill="#fff1d2"/>
+  <circle cx="631" cy="408" r="5" fill="#fff1d2"/>
+</svg>

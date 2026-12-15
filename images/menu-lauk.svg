@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi lauk khas Minang</title>
+  <desc id="description">Sajian lauk berbumbu dengan cabai dan daun sebagai ilustrasi menu sementara.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#704136"/>
+      <stop offset="1" stop-color="#3d241f"/>
+    </linearGradient>
+    <radialGradient id="plate">
+      <stop stop-color="#fffdf8"/>
+      <stop offset=".82" stop-color="#f4e4c9"/>
+      <stop offset="1" stop-color="#d79c4a"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="410" cy="264" r="208" fill="#211614" opacity=".25"/>
+  <circle cx="395" cy="245" r="186" fill="url(#plate)"/>
+  <circle cx="395" cy="245" r="146" fill="#fffdf8"/>
+  <path d="M294 269c-9-43 27-89 74-90 35-1 62 25 60 58-2 37-28 70-68 73-31 2-57-14-66-41Z" fill="#8e3927"/>
+  <path d="M384 215c11-36 53-57 87-37 29 17 42 57 23 85-18 28-58 38-86 17-24-18-32-39-24-65Z" fill="#b84c31"/>
+  <path d="M337 300c28-31 81-35 111-5-11 25-35 41-64 39-23-1-40-12-47-34Z" fill="#bd7d2c"/>
+  <path d="M317 179c19-25 42-37 66-39M477 303c21-13 39-34 46-55" fill="none" stroke="#657941" stroke-linecap="round" stroke-width="12"/>
+  <circle cx="350" cy="230" r="7" fill="#f0c46d"/>
+  <circle cx="441" cy="264" r="6" fill="#f0c46d"/>
+  <path d="M118 103h72M604 413h78" stroke="#f2d18a" stroke-width="3" opacity=".8"/>
+  <circle cx="154" cy="103" r="5" fill="#f2d18a"/>
+  <circle cx="643" cy="413" r="5" fill="#f2d18a"/>
+</svg>

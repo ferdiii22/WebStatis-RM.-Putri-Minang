@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Ilustrasi minuman segar</title>
+  <desc id="description">Dua gelas minuman dingin dengan irisan jeruk sebagai ilustrasi menu sementara.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f3d37e"/>
+      <stop offset="1" stop-color="#db8e48"/>
+    </linearGradient>
+    <linearGradient id="tea" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#c78037"/>
+      <stop offset="1" stop-color="#79452e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="400" cy="260" r="208" fill="#fff6d8" opacity=".24"/>
+  <path d="M209 125h173l-19 276c-2 25-20 41-44 41h-48c-24 0-42-16-44-41Z" fill="#fffdf8" opacity=".82"/>
+  <path d="M225 229h141l-12 170c-2 17-13 27-29 27h-48c-16 0-27-10-29-27Z" fill="url(#tea)"/>
+  <path d="M466 105h164l-18 293c-2 26-21 44-46 44h-38c-25 0-44-18-46-44Z" fill="#fffdf8" opacity=".85"/>
+  <path d="M482 232h132l-11 164c-2 19-14 31-32 31h-39c-18 0-30-12-32-31Z" fill="#efb84e"/>
+  <path d="M284 116l82-61M535 95l76-59" stroke="#fffdf8" stroke-linecap="round" stroke-width="11"/>
+  <circle cx="554" cy="194" r="39" fill="#f5a928"/>
+  <circle cx="554" cy="194" r="25" fill="#ffe89c"/>
+  <path d="M554 169v50M529 194h50M536 176l36 36M572 176l-36 36" stroke="#f5a928" stroke-width="4"/>
+  <path d="M246 251l14 20m20-28 15 20m-7 45 14 18m117-197h82" stroke="#fffdf8" stroke-linecap="round" stroke-width="7" opacity=".75"/>
+  <circle cx="140" cy="378" r="6" fill="#fff8e5"/>
+  <circle cx="687" cy="135" r="8" fill="#fff8e5"/>
+  <circle cx="680" cy="385" r="5" fill="#fff8e5"/>
+</svg>
