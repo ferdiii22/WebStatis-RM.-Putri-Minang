@@ -4,55 +4,80 @@ const CONFIG = {
   telepon: "085218118318",
   teleponTampil: "+62 852-1811-8318",
   instagram: "",
-  showPrice: false
+  showPrice: true
 };
 
 const BUSINESS_ADDRESS = "Jalan Siliwangi Kasturi No.5, Cirendang, Kuningan, Kabupaten Kuningan, Jawa Barat 45517";
 
 // Ganti ilustrasi kategori ini dengan foto asli lewat properti image.
 const MENU_ITEMS = [
-  { category: "Paket Nasi", name: "Nasi Campur Rendang", description: "Nasi hangat dengan rendang berbumbu kaya rempah.", image: "images/menu-paket.svg", price: "" },
-  { category: "Paket Nasi", name: "Nasi Campur Ikan Kembung + Teh Tawar", description: "Ikan kembung dan nasi campur ditemani teh tawar.", image: "images/menu-paket.svg", price: "" },
-  { category: "Paket Nasi", name: "Nasi Campur Ayam", description: "Nasi campur dengan pilihan ayam goreng, bakar, atau gulai, plus teh tawar.", image: "images/menu-paket.svg", price: "" },
-  { category: "Lauk Pauk", name: "Rendang Daging", description: "Daging dengan bumbu rendang khas Minang.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Ayam Goreng", description: "Ayam berbumbu yang digoreng hingga keemasan.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Ayam Bakar", description: "Ayam berbumbu yang dibakar hingga harum.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Ayam Gulai", description: "Ayam dalam gulai kaya rempah.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Ikan Kembung", description: "Ikan kembung, pilihan lauk bercita rasa gurih.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Dendeng Balado", description: "Dendeng dengan balado pedas khas rumah makan Padang.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Telur Balado", description: "Telur dengan balutan sambal balado.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Lauk Pauk", name: "Perkedel", description: "Perkedel lembut yang pas sebagai pelengkap hidangan.", image: "images/menu-lauk.svg", price: "" },
-  { category: "Sayuran & Pelengkap", name: "Gulai Nangka (Cubadak)", description: "Gulai nangka muda dengan kuah berbumbu.", image: "images/menu-pelengkap.svg", price: "" },
-  { category: "Sayuran & Pelengkap", name: "Daun Singkong Rebus", description: "Daun singkong rebus, pelengkap kesukaan masakan Minang.", image: "images/menu-pelengkap.svg", price: "" },
-  { category: "Sayuran & Pelengkap", name: "Sambal Hijau dan Sambal Merah", description: "Dua pilihan sambal untuk menambah nikmat santapan.", image: "images/menu-pelengkap.svg", price: "" },
-  { category: "Minuman", name: "Teh Tawar", description: "Teh sederhana untuk menemani hidangan.", image: "images/menu-minuman.svg", price: "" },
-  { category: "Minuman", name: "Es Teh Manis", description: "Teh manis dingin yang menyegarkan.", image: "images/menu-minuman.svg", price: "" },
-  { category: "Minuman", name: "Es Jeruk", description: "Minuman jeruk dingin yang segar.", image: "images/menu-minuman.svg", price: "" }
+  { nama: "Nasi Campur Rendang", kategori: "Paket Nasi Campur", deskripsi: "Nasi hangat dengan rendang berbumbu kaya rempah.", price: 19000, image: "images/menu-paket.svg" },
+  { nama: "Nasi Campur Ayam Bakar", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ayam bakar berbumbu hingga harum.", price: 19000, image: "images/menu-paket.svg" },
+  { nama: "Nasi Campur Ikan Kembung", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ikan kembung gurih.", price: 17000, image: "images/menu-paket.svg" },
+  { nama: "Nasi Campur Ayam Goreng", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ayam berbumbu yang digoreng keemasan.", price: 19000, image: "images/menu-paket.svg" },
+  { nama: "Nasi Campur Ayam Gulai", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan ayam dalam gulai kaya rempah.", price: 19000, image: "images/menu-paket.svg" },
+  { nama: "Nasi Campur Kikil", kategori: "Paket Nasi Campur", deskripsi: "Nasi campur dengan kikil berbumbu khas Minang.", price: 30000, image: "images/menu-paket.svg" },
+  { nama: "Rendang Daging", kategori: "Lauk Pauk (satuan)", deskripsi: "Daging dengan bumbu rendang khas Minang.", price: 14000, image: "images/menu-lauk.svg" },
+  { nama: "Ikan Kembung", kategori: "Lauk Pauk (satuan)", deskripsi: "Ikan kembung, pilihan lauk bercita rasa gurih.", price: 13000, image: "images/menu-lauk.svg" },
+  { nama: "Perkedel Kentang", kategori: "Lauk Pauk (satuan)", deskripsi: "Perkedel kentang lembut yang pas sebagai lauk.", price: 5000, image: "images/menu-lauk.svg" },
+  { nama: "Telur Balado", kategori: "Lauk Pauk (satuan)", deskripsi: "Telur dengan balutan sambal balado.", price: 5000, image: "images/menu-lauk.svg" },
+  { nama: "Peyek Udang", kategori: "Lauk Pauk (satuan)", deskripsi: "Peyek renyah dengan udang gurih.", price: 5000, image: "images/menu-lauk.svg" },
+  { nama: "Gulai Nangka", kategori: "Sayuran & Pelengkap", deskripsi: "Gulai nangka muda dengan kuah berbumbu.", price: 0, image: "images/menu-pelengkap.svg" },
+  { nama: "Daun Singkong", kategori: "Sayuran & Pelengkap", deskripsi: "Daun singkong rebus, pelengkap kesukaan masakan Minang.", price: 0, image: "images/menu-pelengkap.svg" },
+  { nama: "Teh Tawar", kategori: "Minuman", deskripsi: "Teh sederhana untuk menemani hidangan.", price: 0, image: "images/menu-minuman.svg" },
+  { nama: "Es Teh Manis", kategori: "Minuman", deskripsi: "Teh manis dingin yang menyegarkan.", price: 8000, image: "images/menu-minuman.svg" },
+  { nama: "Es Jeruk", kategori: "Minuman", deskripsi: "Minuman jeruk dingin yang segar.", price: 13000, image: "images/menu-minuman.svg" },
+  { nama: "Jus Alpukat", kategori: "Minuman", deskripsi: "Jus alpukat lembut dan menyegarkan.", price: 13000, image: "images/menu-minuman.svg" }
 ];
 
 const menuGrid = document.querySelector("#menu-grid");
 const filterContainer = document.querySelector("#menu-filters");
-const categories = ["Semua", ...new Set(MENU_ITEMS.map((item) => item.category))];
+const categories = ["Semua", ...new Set(MENU_ITEMS.map((item) => item.kategori))];
+const favoriteNames = new Set([
+  "Nasi Campur Rendang",
+  "Nasi Campur Ayam Bakar",
+  "Nasi Campur Ikan Kembung"
+]);
+const rupiahFormatter = new Intl.NumberFormat("id-ID");
 
 function renderMenu(category = "Semua") {
-  const items = category === "Semua"
-    ? MENU_ITEMS
-    : MENU_ITEMS.filter((item) => item.category === category);
+  const visibleCategories = category === "Semua"
+    ? categories.slice(1)
+    : [category];
 
-  menuGrid.innerHTML = items.map((item, index) => {
-    const price = CONFIG.showPrice && item.price
-      ? `<p class="menu-price">${escapeHtml(item.price)}</p>`
-      : "";
+  menuGrid.innerHTML = visibleCategories.map((menuCategory) => {
+    const items = MENU_ITEMS.filter((item) => item.kategori === menuCategory);
+    const cards = items.map((item, index) => {
+      const priceLabel = item.price === 0
+        ? "Gratis"
+        : `Rp${rupiahFormatter.format(item.price)}`;
+      const favorite = favoriteNames.has(item.nama)
+        ? '<span class="menu-favorite">Favorit</span>'
+        : "";
+      const teaNote = item.kategori === "Paket Nasi Campur"
+        ? '<p class="menu-inclusion">sudah termasuk teh tawar</p>'
+        : "";
+      const price = CONFIG.showPrice
+        ? `<p class="menu-price">${priceLabel}</p>`
+        : "";
+      return `
+        <article class="menu-card" style="--card-index: ${index}">
+          ${favorite}
+          <img src="${escapeHtml(item.image)}" alt="Ilustrasi ${escapeHtml(item.nama)}" loading="lazy">
+          <div class="menu-card-body">
+            <h3>${escapeHtml(item.nama)}</h3>
+            <p class="menu-card-description">${escapeHtml(item.deskripsi)}</p>
+            ${teaNote}
+            ${price}
+          </div>
+        </article>
+      `;
+    }).join("");
     return `
-      <article class="menu-card" style="--card-index: ${index}">
-        <img src="${escapeHtml(item.image)}" alt="Ilustrasi ${escapeHtml(item.name)}" loading="lazy">
-        <div class="menu-card-body">
-          <p class="menu-category">${escapeHtml(item.category)}</p>
-          <h3>${escapeHtml(item.name)}</h3>
-          <p class="menu-card-description">${escapeHtml(item.description)}</p>
-          ${price}
-        </div>
-      </article>
+      <section class="menu-category-group" aria-label="${escapeHtml(menuCategory)}">
+        <h3 class="menu-group-title">${escapeHtml(menuCategory)}</h3>
+        <div class="menu-category-cards">${cards}</div>
+      </section>
     `;
   }).join("");
 }
